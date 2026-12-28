@@ -3,6 +3,10 @@ Free Android app to learn 145 languages, step by step.
 
 ## Download link 🖇️ 
 https://github.com/e10088193-alt/Lingua-Mate/releases/download/v0.8/LinguaMate-v0.8-release.apk
+
+## 👋 Where did you hear about Lingua Mate?
+Downloaded Lingua Mate? Please tell us where you found it: [answer here](https://github.com/e10088193-alt/Lingua-Mate/issues/new?template=where-did-you-hear.yml). It takes 10 seconds and helps us a lot. Thank you!
+
 ## Features
 - 145 languages, learn in English, Urdu and more
 - Levels A1 to C1 with 50 units, dialogues, reading and tests
