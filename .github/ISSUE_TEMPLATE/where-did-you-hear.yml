@@ -1,0 +1,30 @@
+name: "Where did you hear about Lingua Mate?"
+description: "Tell us where you found Lingua Mate"
+title: "[Survey] I heard about Lingua Mate from..."
+labels: ["survey"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for downloading Lingua Mate! Please tell us where you heard about it. This helps us focus on the right place.
+  - type: dropdown
+    id: source
+    attributes:
+      label: "Where did you hear about Lingua Mate?"
+      options:
+        - YouTube
+        - Facebook
+        - TikTok
+        - Google Search
+        - GitHub
+        - Friend
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Anything else?"
+      description: "Optional: which video, page or person?"
+    validations:
+      required: false
